@@ -137,7 +137,7 @@ struct ContentView: View {
             let seconds = Int(time) % 60
             let milliseconds = Int((time.truncatingRemainder(dividingBy: 1)) * 100)
             
-            return String(format: "%02d:%02d.%02d", minutes, seconds, milliseconds)
+            return String(format: "%02d.%02d.%02d", minutes, seconds, milliseconds)
         }
     
     
